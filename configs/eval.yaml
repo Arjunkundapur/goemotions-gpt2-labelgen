@@ -1,0 +1,21 @@
+# Evaluation config (generation-based) using a trained model directory
+model_dir: "artifacts/model"
+artifacts_dir: "artifacts"
+
+dataset_name: "go_emotions"
+dataset_config: "raw"
+
+split: "test"
+max_examples: 2000
+
+max_length: 256
+gen_max_new_tokens: 24
+do_sample: false
+num_beams: 1
+
+prompt_template_version: "v1"
+
+abstain:
+  enabled: true
+  min_labels: 1
+  max_unknown_rate: 0.34

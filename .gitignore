@@ -1,0 +1,25 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+.env
+.env.*
+.ipynb_checkpoints/
+
+# HF caches / artifacts
+.cache/
+artifacts/
+runs/
+outputs/
+wandb/
+
+# pytest
+.pytest_cache/
+
+# OS
+.DS_Store

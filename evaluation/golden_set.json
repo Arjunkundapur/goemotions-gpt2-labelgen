@@ -1,0 +1,34 @@
+[
+  {
+    "id": "golden_1",
+    "text": "I can't believe you did that. I'm really upset right now.",
+    "expected_any_of": [
+      "anger",
+      "annoyance",
+      "disapproval",
+      "disgust",
+      "sadness"
+    ]
+  },
+  {
+    "id": "golden_2",
+    "text": "Thank you so much for your help, I really appreciate it!",
+    "expected_any_of": [
+      "gratitude",
+      "admiration",
+      "joy",
+      "approval",
+      "love"
+    ]
+  },
+  {
+    "id": "golden_3",
+    "text": "I'm not sure this will work, but let's try anyway.",
+    "expected_any_of": [
+      "neutral",
+      "optimism",
+      "curiosity",
+      "nervousness"
+    ]
+  }
+]
